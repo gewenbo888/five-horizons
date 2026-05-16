@@ -31,6 +31,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Five Horizons · 五大远景 — From Now to Cosmos" }],
     title: "Five Horizons · 五大远景",
     description:
       "From now to cosmos — the five horizons of civilization, with their present and future forms side by side.",
@@ -41,6 +42,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Five Horizons · 五大远景",
     description: "Five horizons of civilization — from globalization to interstellar, from pluralism to multiverse.",
