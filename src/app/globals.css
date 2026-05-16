@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,300&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --bg:        #07070f;
+  --bg-soft:   #0c0c1c;
+  --surface:   #0f0f22;
+  --line:      #1f1f3a;
+  --line-soft: #161628;
+  --ink:       #e6e7f3;
+  --ink-dim:   #9aa0bd;
+  --ink-mute:  #5e6485;
+  --cosmos:    #7a89ff;
+  --cosmos-deep:#4256d5;
+  --amber:     #f59e0b;
+  --violet:    #a78bfa;
+  --teal:      #6ee7d3;
+  --rose:      #f59ec1;
+  --gold:      #d4b86a;
+}
+
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--ink); }
+body {
+  font-family: "Spectral", Georgia, serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  background-image:
+    radial-gradient(1400px 700px at 50% -20%, rgba(122, 137, 255, 0.10), transparent 70%),
+    radial-gradient(900px 500px at 90% 110%, rgba(167, 139, 250, 0.06), transparent 70%);
+  background-attachment: fixed;
+}
+
+::selection { background: rgba(122, 137, 255, 0.4); color: #fff; }
+
+.font-display { font-family: "Fraunces", Georgia, serif; font-variation-settings: "opsz" 144; }
+.font-zh { font-family: "Noto Serif SC", "Source Han Serif SC", serif; }
+.font-mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+a { color: inherit; text-decoration: none; }
+a.hover-cosmos:hover { color: var(--cosmos); }
+
+.rule { height: 1px; background: linear-gradient(to right, transparent, var(--line) 20%, var(--line) 80%, transparent); border: 0; }
+.rule-soft { height: 1px; background: var(--line-soft); border: 0; }
+
+.eyebrow {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--ink-mute);
+  text-transform: lowercase;
+}
+
+.h1 { font-family: "Fraunces", serif; font-weight: 300; font-size: clamp(2.4rem, 5vw, 4.6rem); line-height: 1.02; letter-spacing: -0.02em; font-variation-settings: "opsz" 144; }
+.h1 em { font-style: italic; font-weight: 400; color: var(--cosmos); }
+.h2 { font-family: "Fraunces", serif; font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.8rem); line-height: 1.12; font-variation-settings: "opsz" 96; }
+.h3 { font-family: "Fraunces", serif; font-weight: 500; font-size: 1.5rem; line-height: 1.2; font-variation-settings: "opsz" 24; }
+
+.lead {
+  font-family: "Fraunces", serif;
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(1.15rem, 1.6vw, 1.4rem);
+  color: var(--ink-dim);
+  line-height: 1.55;
+}
+
+.zh-body { font-family: "Noto Serif SC", serif; font-weight: 400; line-height: 1.85; }
+
+/* Horizon-specific accents */
+.horizon-interstellar   { --accent: #f59e0b; --accent-soft: rgba(245, 158, 11, 0.16); }
+.horizon-multiverse     { --accent: #a78bfa; --accent-soft: rgba(167, 139, 250, 0.16); }
+.horizon-sustainability { --accent: #6ee7d3; --accent-soft: rgba(110, 231, 211, 0.14); }
+.horizon-progress       { --accent: #f59ec1; --accent-soft: rgba(245, 158, 193, 0.16); }
+.horizon-wisdom         { --accent: #7a89ff; --accent-soft: rgba(122, 137, 255, 0.18); }
+
+.horizon-accent { color: var(--accent); }
+.horizon-bar { width: 28px; height: 2px; background: var(--accent); display: inline-block; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+.card:hover {
+  border-color: var(--accent, var(--line));
+  transform: translateY(-2px);
+}
+
+/* Star backdrop */
+.stars::before {
+  content: "";
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(1px 1px at 20% 30%, rgba(255,255,255,0.5), transparent 50%),
+    radial-gradient(1px 1px at 70% 80%, rgba(255,255,255,0.35), transparent 50%),
+    radial-gradient(1px 1px at 40% 70%, rgba(255,255,255,0.4), transparent 50%),
+    radial-gradient(1px 1px at 85% 20%, rgba(255,255,255,0.3), transparent 50%),
+    radial-gradient(2px 2px at 55% 55%, rgba(255,255,255,0.25), transparent 50%),
+    radial-gradient(1px 1px at 15% 85%, rgba(255,255,255,0.35), transparent 50%),
+    radial-gradient(1px 1px at 92% 60%, rgba(255,255,255,0.3), transparent 50%);
+  background-size: 1200px 800px;
+  opacity: 0.4;
+}
+main { position: relative; z-index: 1; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.fade-up { animation: fadeUp 700ms ease both; }
+.fade-up-2 { animation: fadeUp 700ms ease 120ms both; }
+.fade-up-3 { animation: fadeUp 700ms ease 240ms both; }
+.fade-up-4 { animation: fadeUp 700ms ease 360ms both; }
+
+/* Bilingual visibility */
+html.lang-en .zh-only { display: none; }
+html.lang-zh .en-only { display: none; }
