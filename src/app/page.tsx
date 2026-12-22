@@ -160,6 +160,94 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <hr className="rule my-16" />
+
+      {/* Sovereign Infrastructure */}
+      <section className="py-8 pb-20">
+        <div className="eyebrow mb-3">
+          <span className="en-only">sovereign infrastructure · builder edition</span>
+          <span className="zh-only font-zh">现实主权基础设施 · 创造者实战套件</span>
+        </div>
+        <h2 className="h2 mb-4" style={{ color: "var(--ink)" }}>
+          <span className="en-only">Build your present engine first</span>
+          <span className="zh-only font-zh">先把当下的个人引擎铸成</span>
+        </h2>
+        <p className="lead max-w-[68ch] mb-8">
+          <span className="en-only">
+            Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut.
+          </span>
+          <span className="zh-only font-zh">
+            每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。
+          </span>
+        </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <a
+            href="https://psyverse.fun/pay?src=five-horizons"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="card p-7 block"
+          >
+            <div className="eyebrow mb-2">
+              <span className="en-only">DIGITAL OS · $29 / $49 · ¥99 / ¥199</span>
+              <span className="zh-only font-zh">数字 OS · ¥99 / ¥199 · $29 / $49</span>
+            </div>
+            <div className="font-display text-2xl mb-2" style={{ color: "var(--ink)" }}>
+              <span className="en-only">Reality Sovereignty (180k Words)</span>
+              <span className="zh-only font-zh">《现实主权》五卷本完整版</span>
+            </div>
+            <p className="text-[14px] leading-relaxed" style={{ color: "var(--ink-dim)" }}>
+              <span className="en-only">
+                94-page vector PDF + offline Web-Book + Obsidian vault on autonomous systems and 0%-cut settlement.
+              </span>
+              <span className="zh-only font-zh">
+                94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库，系统拆解一人工业联合体架构。
+              </span>
+            </p>
+            <div className="mt-4 font-mono text-xs" style={{ color: "var(--cosmos)" }}>
+              <span className="en-only">Unlock via psyverse.fun/pay →</span>
+              <span className="zh-only font-zh">前往数字自贩机解锁 →</span>
+            </div>
+          </a>
+          <a
+            href="https://sovereign-ai.psyverse.fun/?src=five-horizons"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="card p-7 block"
+          >
+            <div className="eyebrow mb-2">
+              <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,663</span>
+              <span className="zh-only font-zh">生产套件 · $59 打包（原价 $1,663）</span>
+            </div>
+            <div className="font-display text-2xl mb-2" style={{ color: "var(--ink)" }}>
+              <span className="en-only">Sovereign AI Hub (79 Tools · 77 Kits)</span>
+              <span className="zh-only font-zh">Sovereign AI Hub（79 工具 · 77 源码包）</span>
+            </div>
+            <p className="text-[14px] leading-relaxed" style={{ color: "var(--ink-dim)" }}>
+              <span className="en-only">
+                79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
+              </span>
+              <span className="zh-only font-zh">
+                79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。
+              </span>
+            </p>
+            <div className="mt-4 font-mono text-xs" style={{ color: "var(--amber)" }}>
+              <span className="en-only">Open Sovereign AI Hub →</span>
+              <span className="zh-only font-zh">进入 Sovereign AI Hub →</span>
+            </div>
+          </a>
+        </div>
+        <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs" style={{ color: "var(--ink-mute)" }}>
+          <a href="https://ai-for-money.psyverse.fun/?src=five-horizons" target="_blank" rel="noopener noreferrer" className="hover:underline">
+            <span className="en-only">AI for Money Playbooks ↗</span>
+            <span className="zh-only font-zh">AI 搞钱实战配方库 ↗</span>
+          </a>
+          <a href="https://psyverse.fun/payment?src=five-horizons" target="_blank" rel="noopener noreferrer" className="hover:underline">
+            <span className="en-only">WeChat · Alipay · Base USDC · PayPal ↗</span>
+            <span className="zh-only font-zh">微信 · 支付宝 · Base USDC · PayPal ↗</span>
+          </a>
+        </div>
+      </section>
     </div>
   );
 }
