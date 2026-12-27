@@ -175,10 +175,10 @@ export default function Home() {
         </h2>
         <p className="lead max-w-[68ch] mb-8">
           <span className="en-only">
-            Renting fragmented SaaS & AI APIs drains $1,739+ and 20 hours every week. After 29 days auditing 83 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 81 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut.
+            Renting fragmented SaaS & AI APIs drains $1,815+ and 20 hours every week. After 29 days auditing 87 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 85 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut.
           </span>
           <span className="zh-only font-zh">
-            每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,739（¥12,500+）和大量试错时间。耗时 29 天实测 83 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 81 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。
+            每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,815（¥12,500+）和大量试错时间。耗时 29 天实测 87 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 85 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。
           </span>
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -216,19 +216,19 @@ export default function Home() {
             className="card p-7 block"
           >
             <div className="eyebrow mb-2">
-              <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,739</span>
-              <span className="zh-only font-zh">生产套件 · $59 立省 $1,680（原价 $1,739）</span>
+              <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,815</span>
+              <span className="zh-only font-zh">生产套件 · $59 立省 $1,756（原价 $1,815）</span>
             </div>
             <div className="font-display text-2xl mb-2" style={{ color: "var(--ink)" }}>
-              <span className="en-only">Sovereign AI Hub (83 Tools · 81 Kits)</span>
-              <span className="zh-only font-zh">Sovereign AI Hub（83 工具 · 81 源码包）</span>
+              <span className="en-only">Sovereign AI Hub (87 Tools · 85 Kits)</span>
+              <span className="zh-only font-zh">Sovereign AI Hub（87 工具 · 85 源码包）</span>
             </div>
             <p className="text-[14px] leading-relaxed" style={{ color: "var(--ink-dim)" }}>
               <span className="en-only">
-                83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
+                87 live Base USDC x402 APIs & MCP endpoints plus 85 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
               </span>
               <span className="zh-only font-zh">
-                83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。
+                87 款在线 Base USDC x402 API 与 MCP 端点 + 85 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。
               </span>
             </p>
             <div className="mt-4 font-mono text-xs" style={{ color: "var(--amber)" }}>
@@ -239,8 +239,8 @@ export default function Home() {
         </div>
         <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs" style={{ color: "var(--ink-mute)" }}>
           <a href="https://psyverse.fun/pay?src=five-horizons&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:underline">
-            <span className="en-only">Unlock 81-Kit ($59) →</span>
-            <span className="zh-only font-zh">自贩机 81 件套 ($59) →</span>
+            <span className="en-only">Unlock 85-Kit ($59) →</span>
+            <span className="zh-only font-zh">自贩机 85 件套 ($59) →</span>
           </a>
           <a href="https://psyverse.fun/pay?src=five-horizons&sku=master" target="_blank" rel="noopener noreferrer" className="hover:underline">
             <span className="en-only">Reality Sovereignty ($29/$49) →</span>
