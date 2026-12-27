@@ -175,15 +175,15 @@ export default function Home() {
         </h2>
         <p className="lead max-w-[68ch] mb-8">
           <span className="en-only">
-            Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut.
+            Renting fragmented SaaS & AI APIs drains $1,739+ and 20 hours every week. After 29 days auditing 83 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 81 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut.
           </span>
           <span className="zh-only font-zh">
-            每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。
+            每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,739（¥12,500+）和大量试错时间。耗时 29 天实测 83 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 81 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。
           </span>
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           <a
-            href="https://psyverse.fun/pay?src=five-horizons"
+            href="https://psyverse.fun/pay?src=five-horizons&sku=master#checkout"
             target="_blank"
             rel="noopener noreferrer"
             className="card p-7 block"
