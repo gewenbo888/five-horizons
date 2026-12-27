@@ -216,19 +216,19 @@ export default function Home() {
             className="card p-7 block"
           >
             <div className="eyebrow mb-2">
-              <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,663</span>
-              <span className="zh-only font-zh">生产套件 · $59 打包（原价 $1,663）</span>
+              <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,739</span>
+              <span className="zh-only font-zh">生产套件 · $59 立省 $1,680（原价 $1,739）</span>
             </div>
             <div className="font-display text-2xl mb-2" style={{ color: "var(--ink)" }}>
-              <span className="en-only">Sovereign AI Hub (79 Tools · 77 Kits)</span>
-              <span className="zh-only font-zh">Sovereign AI Hub（79 工具 · 77 源码包）</span>
+              <span className="en-only">Sovereign AI Hub (83 Tools · 81 Kits)</span>
+              <span className="zh-only font-zh">Sovereign AI Hub（83 工具 · 81 源码包）</span>
             </div>
             <p className="text-[14px] leading-relaxed" style={{ color: "var(--ink-dim)" }}>
               <span className="en-only">
-                79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
+                83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.
               </span>
               <span className="zh-only font-zh">
-                79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。
+                83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。
               </span>
             </p>
             <div className="mt-4 font-mono text-xs" style={{ color: "var(--amber)" }}>
@@ -238,6 +238,14 @@ export default function Home() {
           </a>
         </div>
         <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs" style={{ color: "var(--ink-mute)" }}>
+          <a href="https://psyverse.fun/pay?src=five-horizons&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:underline">
+            <span className="en-only">Unlock 81-Kit ($59) →</span>
+            <span className="zh-only font-zh">自贩机 81 件套 ($59) →</span>
+          </a>
+          <a href="https://psyverse.fun/pay?src=five-horizons&sku=master" target="_blank" rel="noopener noreferrer" className="hover:underline">
+            <span className="en-only">Reality Sovereignty ($29/$49) →</span>
+            <span className="zh-only font-zh">《现实主权》(¥99/¥199) →</span>
+          </a>
           <a href="https://ai-for-money.psyverse.fun/?src=five-horizons" target="_blank" rel="noopener noreferrer" className="hover:underline">
             <span className="en-only">AI for Money Playbooks ↗</span>
             <span className="zh-only font-zh">AI 搞钱实战配方库 ↗</span>
